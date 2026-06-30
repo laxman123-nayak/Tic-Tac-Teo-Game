@@ -1,0 +1,62 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    background-image: url(Tic\ tac\ backgroung.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    margin-top: 30px;
+}
+#outercontainer{
+    height: 70vh;
+    width: 70vh;
+    background-color: #606c38;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+#innercantainer{
+    height: 60vh;
+    width: 60vh;
+    /* background-color: #c9e864; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 20px;
+    font-size: 45px;
+    border: none;
+    background-color: #fefae0;
+    color: #bc6c25;
+    font-weight: 550;
+}
+#restart{
+    height: 40px;
+    width: 140px;
+    margin-top: 20px;
+    background-color: #bc6c25;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-bottom: 60px;
+}
+#message{
+    margin-top: 10px;
+    color: #283618;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
